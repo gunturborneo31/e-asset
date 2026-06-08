@@ -1,0 +1,428 @@
+[
+ {
+  "No": 1,
+  "Nama": "Yohanes Andy Abeh S.Sos, M.Si",
+  "NIK": "19730702 199403 1 001",
+  "Pangkat \/ Golongan": "Pembina Utama Muda, (IV\/c)",
+  "Jabatan": "KEPALA ",
+  "Column6": "BAPPELITBANGDA"
+ },
+ {
+  "No": 2,
+  "Nama": "Franciskus Hului, SE., M.Si",
+  "NIK": "19740920 200701 1 012",
+  "Pangkat \/ Golongan": "Pembina, ( IV\/a )",
+  "Jabatan": "SEKRETARIS",
+  "Column6": "BAPPELITBANGDA"
+ },
+ {
+  "No": 3,
+  "Nama": "Stevanus Huvang Jemalung, A.Md                                                                                              ",
+  "NIK": "19761217 200701 1 008",
+  "Pangkat \/ Golongan": "Penata  (III\/c )",
+  "Jabatan": "KEPALA BIDANG ",
+  "Column6": "Perencanaan dan Pengendalian Pemb, Penelitian dan Kerjasama Pembangunan"
+ },
+ {
+  "No": 4,
+  "Nama": "Linge Bahalan, SE ",
+  "NIK": "19830701 201001 1 012",
+  "Pangkat \/ Golongan": "Penata Tk. I, ( III\/d )",
+  "Jabatan": "KEPALA BIDANG ",
+  "Column6": "Perekonomian, Pengembangan SDM, Pemerintahan dan Aparatur"
+ },
+ {
+  "No": 5,
+  "Nama": "Dhespy Tandi Pasauran, S.T",
+  "NIK": "19821228 201505 1 002",
+  "Pangkat \/ Golongan": "Penata, ( III\/c )",
+  "Jabatan": "Plt. KEPALA BIDANG ",
+  "Column6": "Sarana, Prasarana dan Pengembangan Wilayah"
+ },
+ {
+  "No": 6,
+  "Nama": "Rapinus, S.Sos",
+  "NIK": "19771007 200701 1 024",
+  "Pangkat \/ Golongan": "Penata Tk.I ( III\/d )",
+  "Jabatan": "KASUBBID",
+  "Column6": "Pemerintahan dan Aparatur"
+ },
+ {
+  "No": 7,
+  "Nama": "Merty Natalia, SE., MM",
+  "NIK": "19861002 201505 2 001",
+  "Pangkat \/ Golongan": "Penata, ( III\/c )",
+  "Jabatan": "KASUBBID",
+  "Column6": "Sarana Wilayah"
+ },
+ {
+  "No": 8,
+  "Nama": "Leonardo Dakori Karun, S.Hut., M.Si",
+  "NIK": "19821106 201505 1 002",
+  "Pangkat \/ Golongan": "Penata, ( III\/c )",
+  "Jabatan": "KASUBBID",
+  "Column6": "Pengembangan SDM"
+ },
+ {
+  "No": 9,
+  "Nama": "Theopilus David, S.S",
+  "NIK": "19900902 201505 1 002",
+  "Pangkat \/ Golongan": "Penata, ( III\/c )",
+  "Jabatan": "KASUBBID",
+  "Column6": "Perekonomian"
+ },
+ {
+  "No": 10,
+  "Nama": "Marina Hakim, SE                                                 ",
+  "NIK": "19821209 201505 2 001",
+  "Pangkat \/ Golongan": "Penata, ( III\/c )",
+  "Jabatan": "KASUBBID",
+  "Column6": "Penelitian dan Kerjasama Pembangunan"
+ },
+ {
+  "No": 11,
+  "Nama": "Rehabeam, S.T., M.Si",
+  "NIK": "19810823 201505 1 002",
+  "Pangkat \/ Golongan": "Penata, ( III\/c )",
+  "Jabatan": "KASUBBID",
+  "Column6": "Pengembangan Wilayah"
+ },
+ {
+  "No": 13,
+  "Nama": "Benidiktus Lejau, SE",
+  "NIK": "19711128 200604 1 011",
+  "Pangkat \/ Golongan": "Penata, ( III\/c )",
+  "Jabatan": "KASUBBAG",
+  "Column6": "Sekretariat  Sub Bagian Perencanaan Dan Keuangan"
+ },
+ {
+  "No": 14,
+  "Nama": "Egberta helena",
+  "NIK": "198511252020122001",
+  "Pangkat \/ Golongan": "Penata Muda, ( III\/b )",
+  "Jabatan": "KASUBBAG",
+  "Column6": "Sekretariat Sub Bagian Umum dan Kepegawaian"
+ },
+ {
+  "No": 15,
+  "Nama": "Petronius Feliks Nayaan F.H, SE",
+  "NIK": "19880412 202012 1 005",
+  "Pangkat \/ Golongan": "Penata Muda, ( III\/a )",
+  "Jabatan": "STAF",
+  "Column6": "Subbid Perencanaan dan Pengendalian Pemb, Penelitian dan Kerjasama Pembangunan"
+ },
+ {
+  "No": 16,
+  "Nama": "Muh. Dzaudan Sani, S.Si",
+  "NIK": "19910621 202012 1 003",
+  "Pangkat \/ Golongan": "Penata Muda, ( III\/a )",
+  "Jabatan": "STAF",
+  "Column6": "Sarana, Prasarana dan Pengembangan Wilayah"
+ },
+ {
+  "No": 17,
+  "Nama": "Markus Mering Higang",
+  "NIK": "19780107 200801 1 012",
+  "Pangkat \/ Golongan": "Pengatur Tk. I, ( II\/d )",
+  "Jabatan": "Bendahara Pengeluaran",
+  "Column6": "Sekretariat  Sub Bagian Perencanaan Dan Keuangan"
+ },
+ {
+  "No": 18,
+  "Nama": "Qatam Kurniawan",
+  "NIK": "19870729 201505 1 002",
+  "Pangkat \/ Golongan": "Pengatur Muda Tk. I, ( II\/b )",
+  "Jabatan": "Bendahara Barang",
+  "Column6": "Sekretariat Sub Bagian Umum dan Kepegawaian"
+ },
+ {
+  "Nama": "Welem Bilung, SE   ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Elisia Payaq, S.AP",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Yuliana Anyaq, S.AP",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Sisilia Hunyang, A.Md  ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Anggenius Valentinus Bahalan, A.Md",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": " Yuliana Tirah",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Wellyus T      ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "April Gelen  ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Alexius Bayau",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Yohanes Peng",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Emiliana Aonita Aun Pau ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Sisilia Inuq   ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Theofilus Tiung",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Yustina Nyiri ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Firmina Ovisia Bulan",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Veronika Payaq ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Brigita Lahoq",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Helarius Gun",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Elizabeth, SE   ",
+  "Jabatan": "STAF",
+  "Column6": "Subbag Perencanaan dan Keuangan"
+ },
+ {
+  "Nama": "Agustina Ulan,SE    ",
+  "Jabatan": "STAF",
+  "Column6": "Subbag Perencanaan dan Keuangan"
+ },
+ {
+  "Nama": "Yulita Luaq, S.Kom",
+  "Jabatan": "STAF",
+  "Column6": "Subbag Perencanaan dan Keuangan"
+ },
+ {
+  "Nama": "Bonaventura Resxy Nopales Sawing, S.T.",
+  "Jabatan": "STAF",
+  "Column6": "Subbag Perencanaan dan Keuangan"
+ },
+ {
+  "Nama": "Februanus Gaudensius Lawing , S.Sos",
+  "Jabatan": "STAF",
+  "Column6": "Subbag Perencanaan dan Keuangan"
+ },
+ {
+  "Nama": "Nonce Hulau Dian,S.Ak",
+  "Jabatan": "STAF",
+  "Column6": "Subbag Perencanaan dan Keuangan"
+ },
+ {
+  "Nama": "Imelda Hangin  ",
+  "Jabatan": "STAF",
+  "Column6": "Subbag Perencanaan dan Keuangan"
+ },
+ {
+  "Nama": "Ita Purnama",
+  "Jabatan": "STAF",
+  "Column6": "Subbag Perencanaan dan Keuangan"
+ },
+ {
+  "Nama": "Franklin Peter Anton Karundeng,S.Stat",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Darius Balan Ding,Sp.",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Kornelius Lois, S.AB ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Markus Mahad, SE ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Theresia Ping, SE  ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Asion, SE",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Rosalina Tuko, S.AP",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Stefanus Wikbertus Bahalan, A.Md   ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Uci Sandriana",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Viktoria.T.S  ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Adelbertus Octavianus Lalo, SE",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Telen, SP",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Monaldus Madang, S.Sos ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "I Putu Budiana Putra, S.S ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Antonius Awen, S.Sos",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Steffanus Tobi Hayon, S.Pd ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Lusiana Luno, SE ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Viktoria Silo, S.Sn                                 ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Ding,S.I,P",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Januarius Dawing",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Stefanus Ricco",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Heronimus Lie Himang ",
+  "Jabatan": "STAF",
+  "Column6": "SubBag Umum & Kepegawaian"
+ },
+ {
+  "Nama": "Feliks Liah Lawing",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Frizky Romario Rianekuay",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Petronela Pidang Liah ",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Penelitian dan Kerjasama"
+ },
+ {
+  "Nama": "Trias Wisnu Wardhana, SE",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Prasarana Wilayah"
+ },
+ {
+  "Nama": "John Williem Loupaty, S.Kom",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Pengembang Wilayah"
+ },
+ {
+  "Nama": "Natalia Luhung Frans, S.ST",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Prasarana Wilayah"
+ },
+ {
+  "Nama": "Julia Vacum Mona Randa,ST",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Prasarana Wilayah"
+ },
+ {
+  "Nama": "Rida Rusmalina, S.AP",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Perekonomian"
+ },
+ {
+  "Nama": "Sefta Yada Samlan",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Prasarana Wilayah"
+ },
+ {
+  "Nama": "Bhagawan Brantas Prambanan",
+  "Jabatan": "STAF",
+  "Column6": "SubBid Pengembang Wilayah"
+ }
+]
